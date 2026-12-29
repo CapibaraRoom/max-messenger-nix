@@ -23,7 +23,7 @@ let
 in
 stdenv.mkDerivation {
   pname = "max-messenger";
-  version = "26.30.0";
+  version = "26.46.0";
 
   src = fetchurl {
     url = "https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.46.0.87845.deb";
