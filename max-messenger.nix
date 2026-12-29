@@ -26,7 +26,7 @@ stdenv.mkDerivation {
   version = "26.30.0";
 
   src = fetchurl {
-    url = "https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.30.0.78253.deb";
+    url = "https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.46.0.87845.deb";
     hash = "sha256-qMIR0SkfxGynD+6rKlwn8iLXiSQhrjEnWXV0lwa0cNs=";
   };
 
