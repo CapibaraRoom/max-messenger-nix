@@ -27,7 +27,7 @@ stdenv.mkDerivation {
 
   src = fetchurl {
     url = "https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.46.0.87845.deb";
-    hash = "sha256-KeJUeOMnQxzTg9Vv9j0+cmtSiFoZp4lXEk78DObZV68=";
+    hash = "sha256-SRz4v+DYljzh0xONWlNhOqstqds/j3+WMA6L29rjOhI=";
   };
 
   nativeBuildInputs = [ autoPatchelfHook dpkg makeWrapper ];
